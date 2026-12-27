@@ -1,0 +1,7 @@
+{
+  "name": "raat-racer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "node build.js", "dev": "node build.js && npx serve@14.2.4 dist" },
+  "engines": { "node": ">=18" }
+}
